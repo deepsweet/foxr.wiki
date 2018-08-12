@@ -7,6 +7,8 @@
 * ✅ – fully supported
 * 🌗 – partly supported, see comment
 * 🚀 – not implemented but doable for sure, matter of time
+* ❓ – unclear, see comment
+* ❌ – impossible to implement due to Marionette protocol limitations
 
 ## API
 
