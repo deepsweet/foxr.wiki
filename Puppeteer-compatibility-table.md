@@ -15,9 +15,4 @@
 ### puppeteer
 
 | Method    | Status           | Comment  |
-| ------------- |:-------------:| -----:|
-| `connect(options)` |  |  |
-| `createBrowserFetcher([options])`     |  |  |
-| `defaultArgs([options])` |   |  |
-| `executablePath()` |  |  |
-| `launch([options])` |  |  |
+| ------------- | ------------- | ----- |
